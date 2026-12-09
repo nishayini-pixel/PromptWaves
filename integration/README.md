@@ -1,7 +1,7 @@
 
 # Integration Module
 
-Person 3: Nishayini K
+Owner: Nishayini K
 
 Responsibilities:
 
