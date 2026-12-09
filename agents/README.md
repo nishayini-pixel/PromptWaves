@@ -1,7 +1,7 @@
 
 # AI Research Agents
 
-Owner: Person 1
+Owner: Neha M
 
 This module contains the AI research agents responsible for:
 
