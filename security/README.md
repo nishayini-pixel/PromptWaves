@@ -1,7 +1,7 @@
 
 # Security and Verification Module
 
-Owner: Person 2
+Owner: Nehayazhini M
 
 Responsibilities:
 
